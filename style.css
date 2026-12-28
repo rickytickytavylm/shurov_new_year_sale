@@ -40,7 +40,7 @@ img{display:block}
 .intro{display:flex;flex-direction:column;align-items:center;width:100%;padding-top:3.05vw}
 .brand{font-size:clamp(13px,1.04vw,26px);font-weight:700;text-transform:uppercase;letter-spacing:.13em;
  display:flex;align-items:center;gap:1.2em;line-height:1.25;color:#fae3c2}
-.brand::before,.brand::after{content:'';width:4.2vw;height:1px;background:var(--icing);opacity:.65}
+.brand::before,.brand::after{display:none}
 h1{font:470 4.93vw/.99 var(--heading);letter-spacing:-.049em;margin:1.35vw 0 1.25vw;text-wrap:balance}
 .special{font-size:max(17px,1.55vw);line-height:1.24;color:#ffebd2;letter-spacing:-.006em}
 .special b{font-weight:700;color:var(--pearl);white-space:nowrap}
@@ -187,8 +187,7 @@ dialog :is(button,a):focus-visible{outline:2px solid var(--spruce);outline-offse
 @media(max-width:700px){
  .hero{height:172vw}
  .intro{padding-top:23.3vw}
- .brand{font-size:clamp(11px,3vw,17px);letter-spacing:.116em;gap:.8em}
- .brand::before,.brand::after{width:4vw}
+ .brand{font-size:clamp(11px,3vw,17px);letter-spacing:.116em;gap:0}
  h1{font-size:11.05vw;line-height:1;margin:6.95vw auto 5.25vw;letter-spacing:-.053em}
  h1 span{display:block}
  h1 br{display:none}
