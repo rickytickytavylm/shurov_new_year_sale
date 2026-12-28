@@ -1,0 +1,18 @@
+<svg viewBox="0 0 440 110" width="440" height="110" xmlns="http://www.w3.org/2000/svg">
+  <path fill="#09261d" d="M0 0h110v41a55 55 0 0 1-110 0z"/>
+  <path fill="#123421" d="M110 0h110v52a55 55 0 0 1-110 0z"/>
+  <path fill="#09261d" d="M220 0h110v41a55 55 0 0 1-110 0z"/>
+  <path fill="#123421" d="M330 0h110v52a55 55 0 0 1-110 0z"/>
+  <g stroke="#dbc09a" stroke-width="1.8"><path d="M55 0v29M165 0v37M275 0v27M385 0v36"/></g>
+  <path fill="#d64036" d="m55 23 7.5 16 17.5 2-13 12 3.5 18L55 62 39 71l3.5-18L30 41l17.5-2Z"/>
+  <path fill="#ef5a46" d="M55 23v27l-25-9 17.5-2Z"/>
+  <g stroke="#f8dfb6" stroke-width="3.5" stroke-linecap="round" fill="none">
+    <path id="a" d="M165 34v49m-7-43 7 6 7-6m0 37-7-6-7 6"/>
+    <use href="#a" transform="rotate(60 165 58.5)"/><use href="#a" transform="rotate(-60 165 58.5)"/>
+  </g>
+  <g transform="rotate(20 275 46)"><path d="M265 67V37a11 11 0 1 1 22 0v3" stroke="#fff1d2" fill="none" stroke-width="11" stroke-linecap="round"/>
+  <path d="M265 67V37a11 11 0 1 1 22 0v3" stroke="#cb302b" fill="none" stroke-width="11.5" stroke-dasharray="6 6"/></g>
+  <path d="M385 65v17" stroke="#b48b5e" stroke-width="7" stroke-linecap="round"/>
+  <path d="M385 30 371 51h6l-12 13h8l-10 12h44l-10-12h8l-12-13h6Z" fill="#65722a"/>
+  <path d="m374 49 11-6 11 6m-27 13 16-6 16 6m-35 12 19-6 19 6" stroke="#fff2d6" fill="none" stroke-linecap="round" stroke-width="4"/>
+</svg>
